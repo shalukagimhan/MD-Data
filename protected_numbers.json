@@ -1,9 +1,8 @@
 {
-  "updated_at": "2026-11-29T14:06:01.538Z",
-  "total": 2,
+  "updated_at": "2026-11-29T14:06:28.663Z",
+  "total": 1,
   "hashes": [
-    "85d6dd65bb61c9d30eeabdf1c0848cf4215b4e913afe5077d610f4afc0075641",
-    "57e2421bbddaabb88e8cd9dcd0fdb8f04855566738d63a1c147bb9cbf66b69f5"
+    "85d6dd65bb61c9d30eeabdf1c0848cf4215b4e913afe5077d610f4afc0075641"
   ],
   "logs": [
     {
@@ -17,6 +16,12 @@
       "target": "57e2421bbddaabb88e8cd9dcd0fdb8f04855566738d63a1c147bb9cbf66b69f5",
       "action": "protect",
       "timestamp": 1795961161367
+    },
+    {
+      "ip": "553eca9569d37fb2",
+      "target": "57e2421bbddaabb88e8cd9dcd0fdb8f04855566738d63a1c147bb9cbf66b69f5",
+      "action": "remove",
+      "timestamp": 1795961188553
     }
   ]
 }
