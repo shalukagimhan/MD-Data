@@ -6,12 +6,5 @@
     "66a801881b30599ab822903edfe3c02260b1084e4f0729786d655109f9857c48",
     "4caabf5bebc8e3b4759821e1546a86694de22a6a8ba159c2eba865bacd5562c5"
   ],
-  "logs": [
-    {
-      "ip": "7bbd710e549e943e",
-      "target": "1ec3272098d238e17135677f0465311204df9745dc24fa0f44858abae2975807",
-      "action": "remove",
-      "timestamp": 1796115988545
-    }
-  ]
+  "logs": []
 }
