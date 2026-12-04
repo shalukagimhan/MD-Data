@@ -7,12 +7,5 @@
     "4caabf5bebc8e3b4759821e1546a86694de22a6a8ba159c2eba865bacd5562c5",
     "aa9139c43d664f18f80719598ee0e5d06a9dabfbca98ece404efc032f1021572"
   ],
-  "logs": [
-    {
-      "ip": "857252e67af9663c",
-      "target": "aa9139c43d664f18f80719598ee0e5d06a9dabfbca98ece404efc032f1021572",
-      "action": "protect",
-      "timestamp": 1796366045156
-    }
-  ]
+  "logs": []
 }
