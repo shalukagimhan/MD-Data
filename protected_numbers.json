@@ -18,18 +18,5 @@
     "83b935561b7d2bb9aa1b979d2af010d527620a015030fbf4a8fe23da0f9a9d14",
     "deebc650de136750c8870e28cee7ec2a9cd3d1bf1c1301a1861a81a38adb0851"
   ],
-  "logs": [
-    {
-      "ip": "d6bb87efacb6d472",
-      "target": "58497ec68376a66a3f9d1dcac73a27d071fcc676c49ac1bfb65019d0af233279",
-      "action": "protect",
-      "timestamp": 1797130687793
-    },
-    {
-      "ip": "d6bb87efacb6d472",
-      "target": "58497ec68376a66a3f9d1dcac73a27d071fcc676c49ac1bfb65019d0af233279",
-      "action": "remove",
-      "timestamp": 1797130702903
-    }
-  ]
+  "logs": []
 }
