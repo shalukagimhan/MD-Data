@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T02:58:23.126Z",
-  "total": 15,
+  "updated_at": "2026-12-14T20:56:18.435Z",
+  "total": 16,
   "hashes": [
     "85d6dd65bb61c9d30eeabdf1c0848cf4215b4e913afe5077d610f4afc0075641",
     "66a801881b30599ab822903edfe3c02260b1084e4f0729786d655109f9857c48",
@@ -16,7 +16,15 @@
     "a19a0cf0293ed31a900f7889bdc78db2d163bec21f50ff2da513942478d87567",
     "d5a76dd6ea3b762bd2935984ec97f2e87cba3da521c7e96c91d8d6da23364089",
     "83b935561b7d2bb9aa1b979d2af010d527620a015030fbf4a8fe23da0f9a9d14",
-    "deebc650de136750c8870e28cee7ec2a9cd3d1bf1c1301a1861a81a38adb0851"
+    "deebc650de136750c8870e28cee7ec2a9cd3d1bf1c1301a1861a81a38adb0851",
+    "6dc0551682d0b08aa1bf7726b89dec8076823a3d007dde27d7ece9f41fb08d48"
   ],
-  "logs": []
+  "logs": [
+    {
+      "ip": "f15ca533e7d85685",
+      "target": "6dc0551682d0b08aa1bf7726b89dec8076823a3d007dde27d7ece9f41fb08d48",
+      "action": "protect",
+      "timestamp": 1797281778236
+    }
+  ]
 }
