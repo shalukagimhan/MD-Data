@@ -24,12 +24,5 @@
     "a73559ac6f52c4cfc8725be6b2b6d5c325ecb0bb4cfe754322131129689bd0d9",
     "28c30a7374480afb13acdeaac63b4934d1a07e226034dccba0d796c7a907ce73"
   ],
-  "logs": [
-    {
-      "ip": "e6df59f646dbd596",
-      "target": "28c30a7374480afb13acdeaac63b4934d1a07e226034dccba0d796c7a907ce73",
-      "action": "protect",
-      "timestamp": 1797605217897
-    }
-  ]
+  "logs": []
 }
